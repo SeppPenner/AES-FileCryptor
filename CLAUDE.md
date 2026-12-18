@@ -38,7 +38,7 @@ no test project, no `Directory.Build.props` and no `.github` folder.
 dotnet build src/AESFileCryptor.sln -c Release
 ```
 
-- Single target framework `net10.0-windows`, `RuntimeIdentifiers` `win-x64`, no multi-targeting.
+- Single target framework `net11.0-windows`, `RuntimeIdentifiers` `win-x64`, no multi-targeting.
 - All build properties live directly in `AESFileCryptor.vbproj`. There is **no**
   `Directory.Build.props` in this repository.
 - `TreatWarningsAsErrors` is enabled, so every warning breaks the build, NuGet warnings (`NU****`)
